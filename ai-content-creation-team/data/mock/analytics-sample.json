@@ -1,0 +1,19 @@
+[
+  {
+    "contentId": "content_sample01",
+    "platform": "tiktok",
+    "collectedAt": "2026-01-06T08:00:00.000Z",
+    "views": 18420,
+    "impressions": 25788,
+    "watchTimeSeconds": 221040,
+    "completionRate": 0.58,
+    "likes": 1215,
+    "comments": 162,
+    "shares": 243,
+    "saves": 304,
+    "clicks": 101,
+    "follows": 40,
+    "revenue": 12.4,
+    "leads": 8
+  }
+]

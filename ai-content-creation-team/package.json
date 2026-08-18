@@ -1,0 +1,49 @@
+{
+  "name": "ai-content-creation-team",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A fully automated AI Content Creation Team of 7 AI employees, orchestrated end-to-end from research to publishing, with a human approval gate.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "lint": "eslint src tests --ext .ts",
+    "setup": "tsx src/cli.ts setup",
+    "research": "tsx src/cli.ts research",
+    "plan:week": "tsx src/cli.ts plan-week",
+    "draft": "tsx src/cli.ts draft",
+    "approval:sync": "tsx src/cli.ts approval-sync",
+    "publish:approved": "tsx src/cli.ts publish-approved",
+    "analytics:sync": "tsx src/cli.ts analytics-sync",
+    "report:weekly": "tsx src/cli.ts report-weekly",
+    "run:mock": "tsx src/cli.ts run-mock",
+    "run:once": "tsx src/cli.ts run-once",
+    "run:cron": "tsx src/cli.ts run-cron"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "dotenv": "^16.4.5",
+    "googleapis": "^144.0.0",
+    "node-cron": "^3.0.3",
+    "pino": "^9.4.0",
+    "pino-pretty": "^11.2.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^20.14.15",
+    "@types/node-cron": "^3.0.11",
+    "@typescript-eslint/eslint-plugin": "^8.5.0",
+    "@typescript-eslint/parser": "^8.5.0",
+    "eslint": "^8.57.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4",
+    "vitest": "^2.0.5"
+  },
+  "packageManager": "pnpm@9.7.0"
+}
