@@ -1,0 +1,28 @@
+[
+  {
+    "content_id": "content_sample01",
+    "campaign_week": "2026-W02",
+    "platform": "tiktok",
+    "format": "short_video",
+    "content_pillar": "AI Tool Breakdowns",
+    "niche": "AI-powered glow-up for students and young creators",
+    "title": "AI Tool Breakdowns: 3 tools that solve ai tool breakdowns in minutes",
+    "hook": "I tried every AI tool for \"AI Tool Breakdowns\" so you don't have to",
+    "script_or_body": "[Hook - 0-2s] \"I tried every AI tool...\"\n[5-15s] Tool #1 demo...\n[35-45s] CTA: Save this for later",
+    "caption": "I tried every AI tool for this so you don't have to. Save this for later.",
+    "hashtags": "#aitools #studytok #productivity #genz",
+    "cta": "Save this for later",
+    "design_brief": "vibes.so-inspired direction for tiktok: bold headline, high-contrast gradient, glassy accents.",
+    "asset_preview_url": "file://outputs/assets/asset_sample01.svg",
+    "scheduled_time": "",
+    "status": "APPROVED",
+    "reviewer_notes": "Looks great, ship it.",
+    "approved_by": "sample-reviewer@example.com",
+    "approved_at": "2026-01-05T09:00:00.000Z",
+    "published_url": "",
+    "platform_post_id": "",
+    "error_message": "",
+    "created_at": "2026-01-05T08:00:00.000Z",
+    "updated_at": "2026-01-05T09:00:00.000Z"
+  }
+]

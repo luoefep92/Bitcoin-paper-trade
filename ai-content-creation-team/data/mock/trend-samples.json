@@ -1,0 +1,46 @@
+{
+  "id": "trend_sample01",
+  "generatedAt": "2026-01-05T08:00:00.000Z",
+  "audience": "Gen Z / Gen Alpha",
+  "language": "en",
+  "summary": "Sample trend brief showing the shape of Researcher agent output, used for docs and tests.",
+  "niche": {
+    "niche": "AI-powered glow-up for students and young creators",
+    "audience": "Gen Z / Gen Alpha",
+    "rationale": "Covers AI tools, productivity hacks, creator workflows, digital income, study systems, internet culture, and aesthetic tech.",
+    "monetizationPotential": "high",
+    "repeatability": "high",
+    "visualPotential": "high",
+    "crossPlatformFit": "high",
+    "pillars": [
+      {
+        "id": "pillar_ai_tools",
+        "name": "AI Tool Breakdowns",
+        "description": "Fast reviews and 'stacks' of AI tools students/creators actually use.",
+        "whyItWorks": "Discovery + utility content is highly saveable and shareable.",
+        "monetizationPaths": ["affiliate", "AI tool directory", "sponsorships"]
+      },
+      {
+        "id": "pillar_study_systems",
+        "name": "Study & Productivity Systems",
+        "description": "Notion/Canva setups, study schedules, workflow templates.",
+        "whyItWorks": "Evergreen, repeatable, strong digital-product tie-in.",
+        "monetizationPaths": ["digital templates", "Notion packs", "mini-courses"]
+      }
+    ]
+  },
+  "platformOpportunities": [
+    { "platform": "tiktok", "opportunity": "AI tool 'stack' countdowns", "formatRecommendation": "short_video", "confidence": "high" },
+    { "platform": "instagram_carousel", "opportunity": "Step-by-step template breakdowns", "formatRecommendation": "carousel", "confidence": "high" }
+  ],
+  "competitorPatterns": [
+    { "platform": "tiktok", "handleOrAccountType": "AI tool review creators", "pattern": "Fast cuts, on-screen captions, POV openers", "estimatedEngagement": "high" }
+  ],
+  "hashtagClusters": [
+    { "platform": "tiktok", "hashtags": ["#aitools", "#studytok", "#productivity"], "theme": "AI + productivity" }
+  ],
+  "hookPatterns": [
+    { "style": "i_tried_x", "example": "I tried 5 AI study tools so you don't have to", "whyItWorks": "Signals effort + saves the viewer time." }
+  ],
+  "sourcesUsed": ["mock:tiktok-hashtag-trends", "mock:product-hunt-ai-directory"]
+}

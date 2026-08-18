@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+data/*.sqlite
+data/*.sqlite-journal
+data/*.db
+outputs/drafts/*.json
+outputs/assets/*.png
+outputs/assets/*.svg
+outputs/reports/*.md
+!outputs/drafts/.gitkeep
+!outputs/assets/.gitkeep
+!outputs/reports/.gitkeep
+coverage/
+.tsbuildinfo
